@@ -1,0 +1,6 @@
+packages:
+  - 'packages/*'
+  - 'packages/viz-builder/*'
+  - 'apps/*'
+allowBuilds:
+  esbuild: false

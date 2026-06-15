@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.egg
+
+# Node / pnpm
+node_modules/
+.pnpm-store/
+dist/
+*.local
+
+# Environment
+.env
+.env.local
+.env.*.local 
+
+# Mapbox token 等敏感配置
+*.secret
+
+# Build outputs
+packages/*/dist/
+apps/*/dist/
+
+# Turborepo
+.turbo/
+
+# Vite
+*.timestamp-*.mjs
+
+# GIS / 数据文件（通常很大，不入库）
+*.mbtiles
+*.bin
+*.tif
+*.tiff
+*.geotiff
+*.nc
+# 瓦片目录（terrain-builder 输出）
+**/tiles/
+
+# 输入输出
+output/
+datasource/
+
+# 但保留示例 description.json
+!**/examples/**/*.json
+!**/*.description.json
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo

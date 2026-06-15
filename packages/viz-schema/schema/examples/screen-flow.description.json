@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "id": "screen-flow-puget-sound-placeholder",
+  "name": "屏幕空间流场",
+  "type": "SCREEN_FLOW",
+  "createdAt": "2026-05-30T12:00:00Z",
+  "bounds": [-90.0, 0.0, 90.0, 85.0],
+  "resource": {
+    "station": "./station.bin",
+    "uvs": [
+      "./uv0.bin",
+      "./uv1.bin",
+      "./uv2.bin",
+      "./uv3.bin"
+    ],
+    "maskGeojson": "./mask.geojson"
+  },
+  "style": {
+    "particleNum": 65536,
+    "velocityFactor": 10.0,
+    "aaWidth": 1.0,
+    "fillWidth": 2.0,
+    "fadeFactor": 0.97,
+    "framePerStep": 120
+  }
+}

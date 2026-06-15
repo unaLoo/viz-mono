@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "id": "enc-us5wa21m",
+  "name": "US5WA21M",
+  "type": "ENC",
+  "createdAt": "2026-06-12T00:00:00Z",
+  "bounds": [-123.0, 47.0, -122.0, 48.0],
+  "resource": {
+    "tileJsonUrl": "http://localhost:3000/tilejson",
+    "iconBaseUrl":  "http://localhost:3000/static/all"
+  },
+  "style": {
+    "theme":         "DAY_BRIGHT",
+    "showLand":      true,
+    "showSoundings": true,
+    "encLevel":      2
+  }
+}

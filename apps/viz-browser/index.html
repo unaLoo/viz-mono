@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viz Browser</title>
+  <link href="https://api.mapbox.com/mapbox-gl-js/v3.3.0/mapbox-gl.css" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/main.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- 左侧面板 -->
+    <aside id="sidebar">
+      <header class="sidebar-header">
+        <span class="sidebar-title">资源浏览器</span>
+        <button id="btn-export" class="icon-btn" title="导出配置">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M8 1v9M4 6l4 4 4-4M2 13h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </header>
+
+      <!-- 图层列表 -->
+      <div id="layer-list"></div>
+
+      <!-- 底部操作 -->
+      <footer class="sidebar-footer">
+        <button id="btn-show-all" class="footer-btn">全部显示</button>
+        <button id="btn-hide-all" class="footer-btn">全部隐藏</button>
+        <button id="btn-clear"    class="footer-btn footer-btn--danger">清空图层</button>
+      </footer>
+    </aside>
+
+    <!-- 地图区域 -->
+    <main id="map-container">
+      <div id="map"></div>
+
+      <!-- 底部信息栏 / 添加图层入口 -->
+      <div id="bottom-panel">
+        <div id="tab-bar">
+          <button class="tab active" data-tab="add">添加图层</button>
+          <button class="tab" data-tab="style" style="display: none;">样式配置</button>
+          <button class="tab" data-tab="code">SDK 代码</button>
+        </div>
+
+        <div id="tab-content">
+          <!-- 添加图层 Tab -->
+          <div class="tab-pane active" data-tab="add">
+            <div class="url-input-row">
+              <input
+                id="input-url"
+                type="text"
+                placeholder="输入 description.json 的 URL，如 http://localhost:8080/description.json"
+                autocomplete="off"
+                spellcheck="false"
+              />
+              <button id="btn-load">加载</button>
+            </div>
+            <p class="hint" id="load-hint"></p>
+          </div>
+
+          <!-- 样式配置 Tab -->
+          <div class="tab-pane" data-tab="style">
+            <div id="style-editor">
+              <p class="placeholder-text">选中图层后，此处显示可调参数</p>
+            </div>
+          </div>
+
+          <!-- SDK 代码 Tab -->
+          <div class="tab-pane" data-tab="code">
+            <p class="code-label" id="code-label">当前图层：—</p>
+            <pre id="code-block"><code>// 选中图层后，此处显示接入代码</code></pre>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
